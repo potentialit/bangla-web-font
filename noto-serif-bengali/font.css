@@ -1,6 +1,7 @@
 @font-face {
-  font-family:'Noto Serif Bengali', serif;
+  font-family:'Noto Serif Bengali';
   font-display:swap;
-  font-weight:100 900;
+  font-weight:normal;
   font-style:normal;
   src:url('NotoSerifBengali.woff2') format('woff2');
+}
