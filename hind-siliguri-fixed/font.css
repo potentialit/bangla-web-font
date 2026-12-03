@@ -1,0 +1,35 @@
+@font-face {
+  font-family:'HindSiliguriFixed';
+  font-display:swap;
+  font-weight:300;
+  font-style:normal;
+  src:url('HindSiliguriFixed-Light.woff2') format('woff2');
+}
+@font-face {
+  font-family:'HindSiliguriFixed';
+  font-display:swap;
+  font-weight:400;
+  font-style:normal;
+  src:url('HindSiliguriFixed.woff2') format('woff2');
+}
+@font-face {
+  font-family:'HindSiliguriFixed';
+  font-display:swap;
+  font-weight:500;
+  font-style:normal;
+  src:url('HindSiliguriFixed-Medium.woff2') format('woff2');
+}
+@font-face {
+  font-family:'HindSiliguriFixed';
+  font-display:swap;
+  font-weight:600;
+  font-style:normal;
+  src:url('HindSiliguriFixed-SemiBold.woff2') format('woff2');
+}
+@font-face {
+  font-family:'HindSiliguriFixed';
+  font-display:swap;
+  font-weight:700;
+  font-style:normal;
+  src:url('HindSiliguriFixed-Bold.woff2') format('woff2');
+}
