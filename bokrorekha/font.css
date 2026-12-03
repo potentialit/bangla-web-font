@@ -1,6 +1,7 @@
 @font-face {
   font-family:'Bokrorekha';
   font-display:swap;
-  font-weight:100 900;
+  font-weight:normal;
   font-style:normal;
   src:url('Bokrorekha.woff2') format('woff2');
+}
